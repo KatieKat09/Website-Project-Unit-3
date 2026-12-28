@@ -304,3 +304,12 @@ footer {
     align-items:center;
 
 }
+
+.Pet-Details { 
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+}
