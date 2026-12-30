@@ -314,4 +314,6 @@ footer {
     background: white;
     border-radius: 10px;
     box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+    position: absolute;
+    right: 20px;
 }
