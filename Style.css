@@ -316,7 +316,7 @@ footer {
     box-shadow: 0 3px 15px rgba(0,0,0,0.1);
     position: fixed;
     right: 15px;
-    display:flex;
+    display: fixed;
     flex-direction: column;
     gap: 20px;  
 
