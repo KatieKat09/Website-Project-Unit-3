@@ -317,5 +317,7 @@ footer {
     position: absolute;
     right: 20px;
     display:flex;
-
+    flex-direction: column;
+    gap: 20px;  
+    
 }
