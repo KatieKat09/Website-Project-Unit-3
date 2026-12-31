@@ -312,12 +312,12 @@ footer {
     max-width: 650px;
     margin: 50px auto 50px 10%;
     padding: 35px;
-    padding-left: 50px;
+    padding-left: 100px;
     background: white;
     border-radius: 10px;
     box-shadow: 0 3px 15px rgba(0,0,0,0.1);
     position: flex;
-    display: flex;
+    display: fixed;
     flex-direction: column;
     gap: 20px;  
 
