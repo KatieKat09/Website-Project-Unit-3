@@ -319,6 +319,6 @@ footer {
     position: fixed;
     display: flex;
     flex-direction: column;
-    gap: 20px;  
+    right: 20px;  
 
 }
