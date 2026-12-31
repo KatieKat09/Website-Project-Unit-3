@@ -310,14 +310,14 @@ footer {
 .Pet-Details { 
     width: 90%;
     max-width: 650px;
-    margin: 50px auto 50px 10%;
+    margin: 50px auto;
     padding: 35px;
-    padding-left: 100px;
+    padding-right: 50px;
     background: white;
     border-radius: 10px;
     box-shadow: 0 3px 15px rgba(0,0,0,0.1);
-    position: flex;
-    display: fixed;
+    position: fixed;
+    display: flex;
     flex-direction: column;
     gap: 20px;  
 
